@@ -1,0 +1,5 @@
+#Code for addition problems
+x=int(input("Enter the 1st number here"))
+y=int(input("Enter the 2nd number here"))
+sum=x=y
+print("The Sum of the two numbers :",sum)
